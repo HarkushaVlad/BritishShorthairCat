@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+
+# NuGet
+/packages/
+*.nupkg
+
+# Rider / ReSharper
+/.idea/
+riderModule.iml
+/_ReSharper.Caches/
+
+# Visual Studio
+*.user
+*.suo
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SMAPI / Stardew
+*.dll
+*.pdb
+
+/reference/

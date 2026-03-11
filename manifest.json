@@ -1,0 +1,9 @@
+{
+  "Name": "Pupsik Cat",
+  "Author": "Reprodudix",
+  "Version": "1.0.0",
+  "Description": "Adds beloved grey cat :3",
+  "UniqueID": "Reprodudix.PupsikCat",
+  "EntryDLL": "PupsikCat.dll",
+  "UpdateKeys": []
+}
