@@ -16,4 +16,8 @@
         <EmbeddedResource Remove="reference\**" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="assets\" />
+    </ItemGroup>
+
 </Project>
